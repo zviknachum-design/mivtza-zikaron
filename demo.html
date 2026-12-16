@@ -7,12 +7,17 @@
 <meta name="theme-color" content="#1d2b1f">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=12161843">
+<link rel="stylesheet" href="style.css?v=12161903">
 <style>
 .demobar{position:sticky;top:0;z-index:5;background:#121c13;border-bottom:1px solid var(--line);padding:8px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .demobar p{margin:0;flex:1 1 100%;font-size:14px;color:var(--sand)}
 .demobar .btn{min-height:40px;padding:6px 12px;font-size:15px}
 .demobar [data-tab].on{background:var(--sand);color:#1d2b1f}
+.nar{flex:1 1 100%;background:#24351f;border:1px solid var(--sand);border-radius:12px;padding:10px 14px}
+.nar b{display:block;font-size:20px;color:var(--sand)}
+.nar span{display:block;font-size:16px;line-height:1.45}
+.nar.pop{animation:pop .6s ease}
+@keyframes pop{from{background:#4a6a3c}to{background:#24351f}}
 .panes{display:flex;gap:16px;align-items:flex-start}
 .pane{flex:1;min-width:0}
 body[data-show="pa"] #pp, body[data-show="pp"] #pa{display:none}
@@ -21,9 +26,10 @@ body[data-show="pa"] #pp, body[data-show="pp"] #pa{display:none}
 </head>
 <body data-show="pa">
 <div class="demobar"><p>דמו: צוותים מדומים משחקים בזמן אמת. לא נוגע במשחק האמיתי.</p>
+<div class="nar" id="nar"><b id="nh">טוען…</b><span id="nt"></span></div>
 <button class="btn ghost on" data-tab="pa">מסך המארגן</button><button class="btn ghost" data-tab="pp">הטלפון של נועה</button>
 <button class="btn ghost" id="again">להתחיל מחדש</button><a class="link" href="./">חזרה למשחק</a></div>
 <div class="panes"><div class="pane" id="pa"></div><div class="pane" id="pp"></div></div>
-<script type="module" src="demo.js?v=12161843"></script>
+<script type="module" src="demo.js?v=12161903"></script>
 </body>
 </html>
