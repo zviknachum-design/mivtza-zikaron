@@ -4,20 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>מבצע זיכרון · דמו</title>
-<meta name="theme-color" content="#1d2b1f">
+<meta name="theme-color" content="#141b2d">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=12161903">
+<link rel="icon" href="img/icon-64.png"><link rel="apple-touch-icon" href="img/icon-180.png"><link rel="preload" as="image" href="img/badge.webp" type="image/webp">
+<link rel="stylesheet" href="style.css?v=12162139">
 <style>
-.demobar{position:sticky;top:0;z-index:5;background:#121c13;border-bottom:1px solid var(--line);padding:8px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.demobar{position:sticky;top:0;z-index:5;background:#10162a;border-bottom:1px solid var(--line);padding:8px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .demobar p{margin:0;flex:1 1 100%;font-size:14px;color:var(--sand)}
 .demobar .btn{min-height:40px;padding:6px 12px;font-size:15px}
-.demobar [data-tab].on{background:var(--sand);color:#1d2b1f}
-.nar{flex:1 1 100%;background:#24351f;border:1px solid var(--sand);border-radius:12px;padding:10px 14px}
+.demobar [data-tab].on{background:var(--sand);color:#141b2d}
+.nar{flex:1 1 100%;background:#2a2f20;border:1px solid var(--sand);border-radius:12px;padding:10px 14px}
 .nar b{display:block;font-size:20px;color:var(--sand)}
 .nar span{display:block;font-size:16px;line-height:1.45}
 .nar.pop{animation:pop .6s ease}
-@keyframes pop{from{background:#4a6a3c}to{background:#24351f}}
+@keyframes pop{from{background:#5a6040}to{background:#2a2f20}}
 .panes{display:flex;gap:16px;align-items:flex-start}
 .pane{flex:1;min-width:0}
 body[data-show="pa"] #pp, body[data-show="pp"] #pa{display:none}
@@ -30,6 +31,6 @@ body[data-show="pa"] #pp, body[data-show="pp"] #pa{display:none}
 <button class="btn ghost on" data-tab="pa">מסך המארגן</button><button class="btn ghost" data-tab="pp">הטלפון של נועה</button>
 <button class="btn ghost" id="again">להתחיל מחדש</button><a class="link" href="./">חזרה למשחק</a></div>
 <div class="panes"><div class="pane" id="pa"></div><div class="pane" id="pp"></div></div>
-<script type="module" src="demo.js?v=12161903"></script>
+<script type="module" src="demo.js?v=12162139"></script>
 </body>
 </html>
