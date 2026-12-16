@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>מבצע זיכרון · דמו</title>
+<meta name="theme-color" content="#1d2b1f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=12161843">
+<style>
+.demobar{position:sticky;top:0;z-index:5;background:#121c13;border-bottom:1px solid var(--line);padding:8px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.demobar p{margin:0;flex:1 1 100%;font-size:14px;color:var(--sand)}
+.demobar .btn{min-height:40px;padding:6px 12px;font-size:15px}
+.demobar [data-tab].on{background:var(--sand);color:#1d2b1f}
+.panes{display:flex;gap:16px;align-items:flex-start}
+.pane{flex:1;min-width:0}
+body[data-show="pa"] #pp, body[data-show="pp"] #pa{display:none}
+@media (min-width:900px){ body[data-show] .pane{display:block!important} .demobar [data-tab]{display:none} .pane{max-width:560px;margin:0 auto} }
+</style>
+</head>
+<body data-show="pa">
+<div class="demobar"><p>דמו: צוותים מדומים משחקים בזמן אמת. לא נוגע במשחק האמיתי.</p>
+<button class="btn ghost on" data-tab="pa">מסך המארגן</button><button class="btn ghost" data-tab="pp">הטלפון של נועה</button>
+<button class="btn ghost" id="again">להתחיל מחדש</button><a class="link" href="./">חזרה למשחק</a></div>
+<div class="panes"><div class="pane" id="pa"></div><div class="pane" id="pp"></div></div>
+<script type="module" src="demo.js?v=12161843"></script>
+</body>
+</html>
