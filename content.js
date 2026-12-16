@@ -89,10 +89,10 @@ export default {
       perTeam: 2,
       // x, y, r באחוזים מרוחב/גובה התמונה. ratio = גובה חלקי רוחב.
       pairs: [
-        {a: "img/diff-1a.svg", b: "img/diff-1b.svg", ratio: 0.667, x: 54, y: 30, r: 8},
-        {a: "img/diff-2a.svg", b: "img/diff-2b.svg", ratio: 0.667, x: 88, y: 46, r: 8},
-        {a: "img/diff-3a.svg", b: "img/diff-3b.svg", ratio: 0.667, x: 35, y: 10, r: 7},
-        {a: "img/diff-4a.svg", b: "img/diff-4b.svg", ratio: 0.667, x: 45, y: 72, r: 7},
+        {a: "img/diff-1a.jpg", b: "img/diff-1b.jpg", ratio: 0.75, x: 49.8, y: 48.5, r: 7},   // הקומקום הוורוד נהיה כחול
+        {a: "img/diff-2a.jpg", b: "img/diff-2b.jpg", ratio: 0.738, x: 62.7, y: 71.4, r: 7},  // הכיסא הלבן נהיה אדום
+        {a: "img/diff-3a.jpg", b: "img/diff-3b.jpg", ratio: 0.75, x: 18, y: 83.5, r: 9},     // הספסל הירוק נהיה אדום
+        {a: "img/diff-4a.jpg", b: "img/diff-4b.jpg", ratio: 1.333, x: 40, y: 62.5, r: 8},    // השקית הצהובה נהיתה כחולה
       ],
     },
     video: {
@@ -127,5 +127,6 @@ export default {
     order: [1, 3, 4, 5, 2, 0],   // הסדר הנכון: מספרי המשחקים (0 = המשחק הראשון) מצפון לדרום
     penalty: 15,
     win: "כל הכבוד, פלוגה! המבצע הושלם.",
+    winImg: "img/win.jpg",   // תמונה של כל הפלוגה יחד, מופיעה במסך הניצחון
   },
 };

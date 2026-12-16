@@ -98,6 +98,7 @@ canvas.strip{width:100%;height:58vh;background:#000;border-radius:10px;display:b
 .locks li.open span{color:var(--good)}
 .winner{text-align:center;padding-top:12vh}
 .winner h1{font-size:clamp(38px,11vw,64px)}
+.winimg{display:block;width:100%;max-width:640px;margin:18px auto 8px;border-radius:14px;border:2px solid #dcc38c;box-shadow:0 8px 30px #0006}
 .toast{position:fixed;inset-inline:12px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;background:#f3ecd9;color:#141b2d;font-weight:700;padding:14px 16px;border-radius:12px;box-shadow:0 8px 24px #0008;text-align:center;max-width:600px;margin:0 auto}
 .toast.good{background:var(--good)}.toast.bad{background:var(--bad)}
 .sheet{position:fixed;inset:0;background:#000a;z-index:40;display:grid;place-items:center;padding:16px}
