@@ -105,3 +105,6 @@ canvas.strip{width:100%;height:58vh;background:#000;border-radius:10px;display:b
 .track span.now{border-color:var(--hot);color:var(--ink);font-weight:700}
 .huge{font-size:64px;font-weight:800;color:var(--sand);text-align:center}
 @media (prefers-reduced-motion:no-preference){.toast{animation:up .25s ease-out}@keyframes up{from{transform:translateY(20px);opacity:0}}}
+
+.vid{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;margin:10px 0}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
