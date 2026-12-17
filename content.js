@@ -63,17 +63,17 @@ export default {
       intro: "כל אחד מקבל תמונה אחת. יש לכם דקה לעמוד בשורה לפי הסדר שבו הדברים קרו. המקליד התורן מקיש את הסדר.",
       seconds: 60,
       penalty: 30,
-      // הסדר הנכון: בדיוק לפי הרשימה של נחום (17.12, אישר שוב ב-12:11). הכיתוב מופיע מתחת לתמונה, לכן בלי תאריכים.
+      // הסדר הנכון לפי נחום (17.12, 12:13): המספר "מיקום" ברשימה שלו הוא המקום בציר הזמן. בלי תאריכים על המסך.
       photos: [
-        {img: "img/time-1.jpg", title: "עצירה לשכפ\"ץ בגילת"},
-        {img: "img/time-2.jpg", title: "סריקות בקיבוץ"},
-        {img: "img/time-3.jpg", title: "איסוף מחבלים"},
+        {img: "img/time-1.jpg", title: "איסוף מחבלים"},
+        {img: "img/time-2.jpg", title: "עצירה לשכפ\"ץ בגילת"},
+        {img: "img/time-3.jpg", title: "סריקות בקיבוץ"},
         {img: "img/time-4.jpg", title: "וושינגטון, אירוע דרגות"},
-        {img: "img/time-5.jpg", title: "מוצב עלומים"},
+        {img: "img/time-5.jpg", title: "ים המלח"},
         {img: "img/time-6.jpg", title: "קטיף"},
-        {img: "img/time-7.jpg", title: "מסוקים"},
-        {img: "img/time-8.jpg", title: "האירוסין של שמחה"},
-        {img: "img/time-9.jpg", title: "ים המלח"},
+        {img: "img/time-7.jpg", title: "האירוסין של שמחה"},
+        {img: "img/time-8.jpg", title: "מסוקים"},
+        {img: "img/time-9.jpg", title: "מוצב עלומים"},
       ],
     },
     trivia: {
