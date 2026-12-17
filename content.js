@@ -69,7 +69,7 @@ export default {
         {img: "img/time-2.jpg", title: "עצירה לשכפ\"ץ בגילת"},
         {img: "img/time-3.jpg", title: "סריקות בקיבוץ"},
         {img: "img/time-4.jpg", title: "וושינגטון, אירוע דרגות"},
-        {img: "img/time-5.jpg", title: "ים המלח"},
+        {img: "img/time-5.jpg", title: "חילוץ בסנפלינג"},
         {img: "img/time-6.jpg", title: "קטיף"},
         {img: "img/time-7.jpg", title: "האירוסין של שמחה"},
         {img: "img/time-8.jpg", title: "מסוקים"},
