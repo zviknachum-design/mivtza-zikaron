@@ -127,3 +127,4 @@ canvas.strip{width:100%;height:58vh;background:#000;border-radius:10px;display:b
 .lfrom{font-weight:800;color:var(--sand);text-align:left;margin-top:12px}
 .doors .link{display:block;text-align:center}
 .bigans{font-size:1.6rem;font-weight:800;text-align:center;margin:.2rem 0 .6rem;color:var(--sand)}
+body.typing .stage .intro,body.typing .stage .count,body.typing .stage h2,body.typing .stage .stripwrap .btn{display:none}
