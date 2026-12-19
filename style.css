@@ -128,3 +128,4 @@ canvas.strip{width:100%;height:58vh;background:#000;border-radius:10px;display:b
 .doors .link{display:block;text-align:center}
 .bigans{font-size:1.6rem;font-weight:800;text-align:center;margin:.2rem 0 .6rem;color:var(--sand)}
 body.typing .stage .intro,body.typing .stage .count,body.typing .stage h2,body.typing .stage .stripwrap .btn{display:none}
+.guesses li.no{opacity:.55}.guesses li.no span{text-decoration:line-through}.guesses li .row{gap:6px;flex:0 0 auto}
