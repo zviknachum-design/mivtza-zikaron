@@ -122,9 +122,12 @@ canvas.strip{width:100%;height:58vh;background:#000;border-radius:10px;display:b
 
 .vid{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;margin:10px 0}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.letter{max-width:640px;margin:18px auto}
-.ltext{font-size:19px;line-height:1.6;white-space:pre-line;margin:8px 0}
-.lfrom{font-weight:800;color:var(--sand);text-align:left;margin-top:12px}
+.letter{max-width:640px;margin:18px auto;background:#f4ecdc;color:#2b2618;border:1px solid #d9c9a3;border-radius:14px;padding:22px 20px 20px;box-shadow:0 6px 22px rgba(0,0,0,.35);position:relative}
+.letter::before{content:"";position:absolute;inset:8px;border:1px solid rgba(120,100,60,.25);border-radius:10px;pointer-events:none}
+.letter .lab{color:#7a6a45;letter-spacing:.04em;text-align:center;margin:0 0 10px}
+.ltext{font-size:18px;line-height:1.75;white-space:pre-line;margin:8px 0}
+.ltext::first-line{font-weight:800;font-size:21px}
+.lfrom{font-weight:700;color:#5a4a2a;text-align:left;margin-top:16px;white-space:pre-line;line-height:1.5}
 .doors .link{display:block;text-align:center}
 .bigans{font-size:1.6rem;font-weight:800;text-align:center;margin:.2rem 0 .6rem;color:var(--sand)}
 body.typing .stage .intro,body.typing .stage .count,body.typing .stage h2,body.typing .stage .stripwrap .btn{display:none}
